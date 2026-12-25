@@ -1,34 +1,5 @@
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">, I'm Gustavo Rabelo</h1>
-<p align="center">
-   <img src="https://readme-typing-svg.herokuapp.com?color=FFFFFF&center=true&vCenter=true&pause=1000&width=500&lines=Software+Developer;Aspiring+Software+Engineer;Problem+Solving+%26+Algorithms" alt="Typing SVG" />
-</p>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+Software engineer in São Paulo, Brazil.
 
-## <img src="https://media2.giphy.com/media/iIGT8Y1rOYhBpdHh1C/giphy.gif" width="25"> About Me
+Building production web applications, APIs, and serverless services with TypeScript, Node.js, and React.
 
-- 🎓 Graduated in Systems Analysis and Development (FIAP)  
-- 👨‍💻 Software Developer @Econverse focusing on React and modern web technologies  
-- 🧠 Strong focus on problem solving, algorithms and clean code principles  
-- 🚀 Currently mastering React, TypeScript and frontend architecture  
-- 🌱 Building scalable and performant web applications with best practices
-
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="25"> Skills
-
-<p align="center">
-  <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=js,java,ts,python,cpp,react,nodejs,spring,bun,go,git,postgresql&perline=4">
-  </a>
-</p>
-
-## <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="30px"> Contact Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/rbll0" target="_blank" title="LinkedIn">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:gurabelo09@gmail.com" target="_blank" title="Gmail">
-    <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email"/>
-  </a>
-  &nbsp;&nbsp;
-</p>
+[LinkedIn](https://www.linkedin.com/in/rbll0) · [Email](mailto:gurabelo.dev@gmail.com)
